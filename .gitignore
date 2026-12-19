@@ -1,0 +1,9 @@
+@".env
+__pycache__/
+.venv/
+node_modules/
+*.pyc
+.claude/settings.local.json" | Out-File -Encoding utf8 .gitignore
+git add .gitignore
+git commit -m "chore: initial commit"
+git push -u origin main
