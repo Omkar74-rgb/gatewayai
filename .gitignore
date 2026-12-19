@@ -7,3 +7,5 @@ node_modules/
 git add .gitignore
 git commit -m "chore: initial commit"
 git push -u origin main
+backend/.env
+.env
